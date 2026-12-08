@@ -6,7 +6,24 @@
     <description>Recent content in ハッカソン on Happy RC Blog !</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 13 Feb 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://tomokiikegami.github.io/Happy_RC.github.io/tags/%E3%83%8F%E3%83%83%E3%82%AB%E3%82%BD%E3%83%B3/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tomokiikegami.github.io/Happy_RC.github.io/tags/%E3%83%8F%E3%83%83%E3%82%AB%E3%82%BD%E3%83%B3/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fish×Tech Hackathon [2026/1/24~3/15]</title>
+      <link>https://tomokiikegami.github.io/Happy_RC.github.io/2026/12/08/fish_tech_hackathon_2026/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://tomokiikegami.github.io/Happy_RC.github.io/2026/12/08/fish_tech_hackathon_2026/</guid>
+      <description>～ 目次 ～   1. イベント概要 2. アイデア出し（Day 1） 3. アイデアまとめ（Day 2までの約2か月間） 4. 最終的な提案（Day 2） 〜リモート勝手丼+ミニゲーム〜 5. ソースコード 6. まとめ 7. 謝辞   記事執筆: Tomoki Ikegami (Fish×Techハッカソン Dチームメンバー)
+1. イベント概要 　石川の海の幸をアップデートする というテーマでサービス提案やアプリ開発、ビジュアライズなど行い発表するというイベントでした（イベント概要ページ）。どちらも金沢市で開催され、一日目（2026/01/24）はITプラザ武蔵、二日目の発表は（2026/03/15）は地場産業振興センターでやりました。
+2. アイデア出し（Day 1） 　一日目に、事務局の方からイベント概要の説明を受けた他、漁協の方や大学の先生から、石川県の漁業に関する現状を共有していただく時間がありました。
+　さらに、現地調査の時間も設けられており、私たちのチームは近江町市場やその近くにある百貨店（金沢エムザ）の魚売り場に行って調査を行いました。
+  ☝　現地調査やインタビューで感じたことなどから各々がアイデア出しを行った  3. アイデアまとめ（Day 2までの約2か月間） 　一日目のアイデアを各自持ち帰り、もう一度各自アイデアを整理しました。Discordでオンラインミーティングも開催し、チームとしての提案をまとめ各自の作業内容を決めていきました。
+4. 最終的な提案（Day 2） 〜リモート勝手丼+ミニゲーム〜 　最終日は、チームでまとめた提案について発表を行いました（Miyazaki氏が代表してプレゼンしてくださりました）。
+　私たちのチームはリモートで市場の魚などをタブレットなどで見ながら丼の具材を決め、注文した勝手丼が自分のもとに届くサービスを提案することにしました。勝手丼が届くまでの待ち時間は暇なので、タブレットでゲームを楽しめるようなアプリにしました。
+　発表だけでなく、当日はデモのセッションがあり、各チームのブースで成果物を共有・体験できる時間もあったので楽しかったです。
+          5.</description>
+    </item>
+    
     <item>
       <title>Qiita Hackathon [予選]</title>
       <link>https://tomokiikegami.github.io/Happy_RC.github.io/2024/02/13/qiita_hackathon_2024_qualifying/</link>
