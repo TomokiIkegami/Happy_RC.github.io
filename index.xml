@@ -6,7 +6,22 @@
     <description>Recent content on Happy RC Blog !</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tomokiikegami.github.io/Happy_RC.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tomokiikegami.github.io/Happy_RC.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>能登オフグリッドコミュニティの3Dイメージを作ってみた</title>
+      <link>https://tomokiikegami.github.io/Happy_RC.github.io/2026/12/10/mitsuke_broject/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://tomokiikegami.github.io/Happy_RC.github.io/2026/12/10/mitsuke_broject/</guid>
+      <description>作成したもの 　下が実際に作ったものです。こちらのリンクからも全画面プレイできます。
+　パソコンだとキーボードのWASDで移動、マウス操作で視点変更ができます。あと、Shiftキーを押しながら操作すると、早歩きできます。
+　Blenderで作ったワールドをUnityにインポートして、マテリアルの設定やプレイヤーの設定をしていきました。
+　それぞれの施設の配置とか個数が特に悩んだのと、Unityに慣れていなかったので、細かい操作を覚えるのが少し大変でしたが、形になって嬉しいです！
+製作の様子 　ワールドのオブジェクトは、Blenderを使って手作りで作成しました。
+　めっちゃローポリで見た目がカクカクなので 1990年代の3Dゲームを彷彿とさせる感じなんですが（笑）、テクスチャやマテリアルでなんとかそれっぽい感じになりました。テクスチャはPoly Havenのものを使わせていただきました。
+  ☝　初めはこんな感じで、海と陸を板ポリで作成しました。極度に抽象化された見附島（円錐形）があります...    ☝　陸に色んな建物を設置していく    ☝　温泉（っぽいオブジェクト）を作って設置    ☝　歩道を板ポリの分割とか押し出しで作成    ☝　Blenderでレンダリングした画像    ☝　FBX形式で書き出したBlenderのワールドをUnityにインポート    ☝　温泉の湯気をUnityで再現してみる（以外とここが大変だったw）  ソースコード 　GitHubに上げておきました。上手くいかないことも多かったので、色々と試行錯誤した記録が残っています（笑）</description>
+    </item>
+    
     <item>
       <title>Fish×Tech Hackathon [2026/1/24~3/15]</title>
       <link>https://tomokiikegami.github.io/Happy_RC.github.io/2026/12/08/fish_tech_hackathon_2026/</link>
@@ -22,21 +37,6 @@
 　私たちのチームはリモートで市場の魚などをタブレットなどで見ながら丼の具材を決め、注文した勝手丼が自分のもとに届くサービスを提案することにしました。勝手丼が届くまでの待ち時間は暇なので、タブレットでゲームを楽しめるようなアプリにしました。
 　発表だけでなく、当日はデモのセッションがあり、各チームのブースで成果物を共有・体験できる時間もあったので楽しかったです。
           5.</description>
-    </item>
-    
-    <item>
-      <title>能登オフグリッドコミュニティの3Dイメージを作ってみた</title>
-      <link>https://tomokiikegami.github.io/Happy_RC.github.io/2026/12/08/mitsuke_broject/</link>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://tomokiikegami.github.io/Happy_RC.github.io/2026/12/08/mitsuke_broject/</guid>
-      <description>作成したもの 　下が実際に作ったものです。こちらのリンクからも全画面プレイできます。
-　パソコンだとキーボードのWASDで移動、マウス操作で視点変更ができます。あと、Shiftキーを押しながら操作すると、早歩きできます。
-　Blenderで作ったワールドをUnityにインポートして、マテリアルの設定やプレイヤーの設定をしていきました。
-　それぞれの施設の配置とか個数が特に悩んだのと、Unityに慣れていなかったので、細かい操作を覚えるのが少し大変でしたが、形になって嬉しいです！
-製作の様子 　ワールドのオブジェクトは、Blenderを使って手作りで作成しました。
-　めっちゃローポリで見た目がカクカクなので 1990年代の3Dゲームを彷彿とさせる感じなんですが（笑）、テクスチャやマテリアルでなんとかそれっぽい感じになりました。テクスチャはPoly Havenのものを使わせていただきました。
-  ☝　初めはこんな感じで、海と陸を板ポリで作成しました。極度に抽象化された見附島（円錐形）があります...    ☝　陸に色んな建物を設置していく    ☝　温泉（っぽいオブジェクト）を作って設置    ☝　歩道を板ポリの分割とか押し出しで作成    ☝　Blenderでレンダリングした画像    ☝　FBX形式で書き出したBlenderのワールドをUnityにインポート    ☝　温泉の湯気をUnityで再現してみる（以外とここが大変だったw）  ソースコード 　GitHubに上げておきました。上手くいかないことも多かったので、色々と試行錯誤した記録が残っています（笑）</description>
     </item>
     
     <item>
