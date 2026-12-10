@@ -25,6 +25,19 @@
     </item>
     
     <item>
+      <title>能登オフグリッドコミュニティの3Dイメージを作ってみた</title>
+      <link>https://tomokiikegami.github.io/Happy_RC.github.io/2026/12/08/mitsuke_broject/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://tomokiikegami.github.io/Happy_RC.github.io/2026/12/08/mitsuke_broject/</guid>
+      <description>作成したもの 　下が実際に作ったものです。こちらのリンクからも全画面プレイできます。
+　パソコンだとキーボードのWASDで移動、マウス操作で視点変更ができます。あと、Shiftキーを押しながら操作すると、早歩きできます。
+　Blenderで作ったワールドをUnityにインポートして、マテリアルの設定やプレイヤーの設定をしていきました。
+　それぞれの施設の配置とか個数が特に悩んだのと、Unityに慣れていなかったので、細かい操作を覚えるのが少し大変でしたが、形になって嬉しいです！
+ソースコード 　GitHubに上げておきました。上手くいかないことも多かったので、色々と試行錯誤した記録が残っています（笑）</description>
+    </item>
+    
+    <item>
       <title>Autodesk Fusionで保存時に説明を入力できるアドイン【FusionDescribedSave】を作ってみた</title>
       <link>https://tomokiikegami.github.io/Happy_RC.github.io/2026/11/15/fusion_described_save/</link>
       <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>

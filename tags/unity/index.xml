@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Unity on Happy RC Blog !</title>
+    <link>https://tomokiikegami.github.io/Happy_RC.github.io/tags/unity/</link>
+    <description>Recent content in Unity on Happy RC Blog !</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tomokiikegami.github.io/Happy_RC.github.io/tags/unity/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>能登オフグリッドコミュニティの3Dイメージを作ってみた</title>
+      <link>https://tomokiikegami.github.io/Happy_RC.github.io/2026/12/08/mitsuke_broject/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://tomokiikegami.github.io/Happy_RC.github.io/2026/12/08/mitsuke_broject/</guid>
+      <description>作成したもの 　下が実際に作ったものです。こちらのリンクからも全画面プレイできます。
+　パソコンだとキーボードのWASDで移動、マウス操作で視点変更ができます。あと、Shiftキーを押しながら操作すると、早歩きできます。
+　Blenderで作ったワールドをUnityにインポートして、マテリアルの設定やプレイヤーの設定をしていきました。
+　それぞれの施設の配置とか個数が特に悩んだのと、Unityに慣れていなかったので、細かい操作を覚えるのが少し大変でしたが、形になって嬉しいです！
+ソースコード 　GitHubに上げておきました。上手くいかないことも多かったので、色々と試行錯誤した記録が残っています（笑）</description>
+    </item>
+    
+  </channel>
+</rss>

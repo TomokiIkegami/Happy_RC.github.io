@@ -117,6 +117,15 @@
         // Desktop style: Render the game canvas container in a window that can be maximized to fullscreen:
         fullscreenContainer.style.width = "960px";
         fullscreenContainer.style.height = "600px";
+
+        const unityContainer = document.querySelector("#unity-container");
+        const resizeUnityPlayer = () => {
+          const scale = Math.min(window.innerWidth / 960, window.innerHeight / 638, 1);
+          unityContainer.style.transform = `translate(-50%, -50%) scale(${scale})`;
+        };
+
+        resizeUnityPlayer();
+        window.addEventListener("resize", resizeUnityPlayer);
       }
 
 
